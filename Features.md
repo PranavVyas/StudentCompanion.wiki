@@ -24,3 +24,16 @@ Student companion comes with features that makes student life easier by taking c
 ***
 * **Dark Theme** (Available only in Paid Version)\
 -By Enabling the dark mode in the settings page you can use dark mode. Why us there Dark Mode ? Well It saves some battery on AMOLED Screens and main reason is It looks Cool 😉
+***
+* **Screenshots**
+![Screen 1](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_1.png)
+![Screen 2](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_2.png)
+![Screen 3](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_3.png)
+![Screen 4](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_4.png)
+![Screen 5](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_5.png)
+![Screen 6](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_6.png)
+![Screen 7](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_7.png)
+![Screen 8](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_8.png)
+![Screen 9](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_9.png)
+![Screen 10](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_10.png)
+![Screen 11](https://github.com/PranavVyas/StudentCompanion/blob/master/Screenshots/student_compainion_free_11.png)
